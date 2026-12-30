@@ -1,0 +1,25 @@
+{
+  "name": "chess-matrouh",
+  "version": "1.0.0",
+  "description": "Chess Matrouh - Live Chess Broadcasting Platform created by Mohamed Zaki",
+  "private": true,
+  "scripts": {
+    "build": "npm.cmd --prefix client run build",
+    "start": "node server/index.js",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "npm.cmd --prefix client run dev",
+    "test:sync": "node server/test-sync.js"
+  },
+  "dependencies": {
+    "chess.js": "^1.0.0-beta.8",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "socket.io": "^4.8.1",
+    "stockfish": "^16.0.0"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.1"
+  }
+}

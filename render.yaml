@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: matruh-chess
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm --prefix client install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ENCRYPTION_KEY
+        generateValue: true
+      - key: STOCKFISH_DEPTH
+        value: "12"
+      - key: STOCKFISH_MOVETIME_MS
+        value: "600"
